@@ -1,0 +1,1 @@
+Crown Network is a social network revolving around friendships, the creation and maintaining of friendships. We have decided to build this community as a way to make friends without the restrictions of Friend limits. We are constantly working on developing new and better features to help users have a unique and great experience within Crown Network!
