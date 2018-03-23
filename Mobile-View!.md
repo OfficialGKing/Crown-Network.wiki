@@ -1,4 +1,2 @@
 ## Mobile UPDATE!
-**We're expecting to release the new update on March 20, 2018!**
-
-Crown Network works a lot on trying to create friendships with its users. The Mobile update allows users to enter the site and view it fully.
+The Mobile Update has been released, please know currently not _all_ features have been implemented into the mobile version of Crown Network. Expect updates from time to time carrying updates that will progress your experience using our mobile version. Crown Network uses automatic "sensors" when entering your mobile browser to access our site, if it senses your using a phone, it'll redirect you to our mobile version of the site.
